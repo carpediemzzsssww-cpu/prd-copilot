@@ -1,0 +1,8 @@
+streamlit
+requests
+numpy
+pypdf
+python-docx
+openpyxl
+python-pptx
+faiss-cpu
